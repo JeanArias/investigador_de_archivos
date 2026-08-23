@@ -1,0 +1,11 @@
+===== REPORTE FINAL =====
+Ana - 85 - 92% - APROBADO
+Carlos - 72 - 80% - APROBADO
+María - 95 - 98% - APROBADO
+Pedro - 58 - 65% - REPROBADO
+Laura - 88 - 90% - APROBADO
+
+Promedio de notas: 79.6
+Promedio de asistencia: 85%
+Aprobados: 4
+Reprobados: 1
