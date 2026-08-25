@@ -1,0 +1,15 @@
+=== REPORTE DE ANÁLISIS DE ESTUDIANTES ===
+
+Detalle de estudiantes:
+101 - Ana: Nota 85, Asistencia 92%, Aprobado
+102 - Carlos: Nota 72, Asistencia 80%, Aprobado
+103 - María: Nota 95, Asistencia 98%, Aprobado
+104 - Pedro: Nota 58, Asistencia 65%, Reprobado
+105 - Laura: Nota 88, Asistencia 90%, Aprobado
+
+Promedio de notas: 79.60
+Promedio de asistencia: 85.00%
+Mejor nota: María (95)
+Peor nota: Pedro (58)
+Aprobados: 4
+Reprobados: 1
